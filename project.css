@@ -1,0 +1,129 @@
+.projects{
+    padding: 4rem 2rem;
+    background-color: #fff;
+    text-align: center;
+}
+
+.projects h2{
+    font-size: 2.5rem;
+    color: #007bff;
+    margin-bottom: 3rem;
+}
+
+.project-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr; /*repeat(auto-fit, minmax(200px,1fr)); */
+    gap: 2rem;
+    max-width: 690px;
+    margin: 0 auto;
+}
+
+.project-card{
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 10px;  
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+}
+
+.project-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.project-card img{
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.project-card h3{
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.project-card p{
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
+}
+
+.project-card .tech{
+    font-size: 0.9rem;
+    color: #6c757d;
+    font-style: italic;
+}
+
+.project-links{
+    margin-top: 1rem;
+}
+
+.project-links a{
+    margin-right: 1rem;
+    text-decoration: none;
+    font-weight: 600;
+    color: #007bff;
+    transition: color 0.3s ease;
+}
+
+.project-links a:hover{
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+@media(max-width: 768px) {
+    .project-card{
+        text-align: center;
+    }
+    .project-links a{
+        display: inline-block;
+        margin-top: 0.5rem;
+    }
+}
+
+@media (max-width: 480px){
+    .project{
+        padding: 2rem 1rem;
+    }
+    .project-grid{
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    .project-card{
+        margin: 0 auto;
+        width: 100%;
+        max-width: 350px;
+    }
+    .projects h2{
+    font-size: 1.5rem;
+    }
+
+    .project-card h3{
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+    }
+
+    .project-card p{
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
+    }
+
+    .project-links a{
+    margin-right: 1rem;
+    text-decoration: none;
+    font-weight: 500;
+    color: #007bff;
+    transition: color 0.3s ease;
+    }
+    .project-card .tech{
+    font-size: 0.85rem;
+    }
+
+}

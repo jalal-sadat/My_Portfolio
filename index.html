@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Jalal Sadat</title>
+        <!-- CSS stylesheet -->
+        <link rel="stylesheet" href="header.css">
+        <link rel="stylesheet" href="home.css">
+        <link rel="stylesheet" href="about.css">
+        <link rel="stylesheet" href="project.css">
+        <link rel="stylesheet" href="contact.css">
+        <link rel="stylesheet" href="footer.css">
+    </head>
+    <body>
+ 
+        <!-- my header (Navbar) -->
+        <header>
+            <nav class="navbar">
+                <div class="logo">Jalal Sadat</div>       
+                
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+     
+        <main>
+        <!--Home section  -->
+        <section id="home" class="hero">
+           <div class="hero-content">
+            <h1>Hi, I'm Jalal Sadat</h1>
+            <h2>Frontend Web Developer</h2>
+            <p>Creating beautiful, responsive websites to bring your
+                ideas to life.</p>
+                <div class="hero-buttons">
+                  <a href="#projects" class="btn btn-primary">View Projects</a>
+                  <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+           </div>
+            <div class="hero-image">
+                <img class="profile-image" src="Images/Jalal-Sadat.jpg" alt="Jalal Sadat">
+            </div>
+        </section>
+
+        <!-- About section -->
+         <section class="about" id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                  <p>Hello! I'm Jalal Sadat, a creative calligrapher, author, and passionate frontend web developer.</p>
+                     <p>With a keen eye for detail and design, I blend creativity and technology to craft meaningful user experiences.</p>
+                        <p>My calligraphy work inspires my approach to typography and visual harmony in web design.</p>
+                     <p>
+                        I have solved more than 2200 problems on the CodeChef platform.  
+                        <a href="https://www.codechef.com/users/jalal6" target="_blank" rel="noopener noreferrer">Click here to visit my CodeChef account</a>.
+                    </p>
+                </div>
+            </div>
+         </section>
+
+         <!-- Projects section -->
+         <section class="projects" id="projects">
+            <h2>My Projects</h2>
+            <!-- First Projects -->
+            <div class="project-grid">
+                <div class="project-card">
+                <img src="Images/Jalal-Sadat.jpg" alt="project one screen shot">
+                <h3>Poject Title</h3>
+                <p>Brief description of the project.</p>
+                <p class="tech">HTML, CSS</p>
+                <div class="project-links">
+                    <a href="#" target="_blank">Live Deme</a>
+                    <a href="#" target="_blank">Github</a>
+                </div>
+            </div>
+            <!-- Second Projects -->
+                <div class="project-card">
+                <img src="Images/Jalal-Sadat.jpg" alt="project one screen shot">
+                <h3>Poject Title</h3>
+                <p>Brief description of the project.</p>
+                <p class="tech">HTML, CSS</p>
+                <div class="project-links">
+                    <a href="#" target="_blank">Live Deme</a>
+                    <a href="#" target="_blank">Github</a>
+                </div>
+            </div>
+         </section>
+        
+         <!--Contact Me section  -->
+         <section class="contact" id="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="POST" class="contact-form">
+               
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required placeholder="Jalal Sadat">
+            
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="sadatsayedjalal50@gmail.com">
+                
+                <label for="message">Message</label>
+                <textarea name="message" id="message" rows="5" required placeholder="Write your message here"></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+         </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 Jalal Sadat. All rights reserved.</p>
+    </footer>
+
+        
+    </body>
+</html>
